@@ -3,7 +3,7 @@
 <tr><th>ECC off</th><th>ECC on</th><th>ECC off</th><th>ECC on^</th><th>ECC off</th><th>ECC on</th></tr>
 
 <tr><td rowspan="1">AMD</td>
-<td>FirePro S9150</td><td></td><td></td><td>320</td><td>280</td>
+<td>FirePro S9150</td><td>273</td><td></td><td>320</td><td>280</td>
 </tr>
 
 <tr><td rowspan="3">NVIDIA</td>
