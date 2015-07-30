@@ -1,16 +1,16 @@
 <table>
 <tr><th rowspan="2">Vendor</th><th rowspan="2">Device</th><th colspan="2">Result</th><th colspan="2">Theoretical Peak</th><th colspan="2">% Peak</th></tr>
-<tr><th>ECC off</th><th>ECC on</th><th>ECC off</th><th>ECC on</th><th>ECC off</th><th>ECC on</th></tr>
+<tr><th>ECC off</th><th>ECC on^</th><th>ECC off</th><th>ECC on</th><th>ECC off</th><th>ECC on</th></tr>
 
 <tr><td rowspan="1">AMD</td>
-<td>FirePro S9150</td>
+<td>FirePro S9150</td><td></td><td></td><td>320</td><td>280</td>
 </tr>
 
 <tr><td rowspan="3">NVIDIA</td>
-<td>K20c</td></tr>
-<tr><td>K40c</td></tr>
-<tr><td>K80</td>
-</tr>
+<td>K20c</td><td></td><td></td><td>208</td><td>182</td></tr>
+<tr><td>K40c</td><td></td><td></td><td>288</td><td>252</td></tr>
+<tr><td>K80</td><td></td><td></td><td>480 (240 x 2)</td><td>420 (210 x 2)</td></tr>
 
 </table>
 
+^ Calculated as 87.5% of ECC off
