@@ -9,7 +9,7 @@
 <tr><td rowspan="3">NVIDIA</td>
 <td>K20c</td><td></td><td></td><td>208</td><td>182</td></tr>
 <tr><td>K40c</td><td></td><td></td><td>288</td><td>252</td></tr>
-<tr><td>K80</td><td></td><td></td><td>480 (240 x 2)</td><td>420 (210 x 2)</td></tr>
+<tr><td>K80</td><td>205</td><td>182</td><td>480 (240 x 2)</td><td>420 (210 x 2)</td></tr>
 
 </table>
 
