@@ -20,4 +20,6 @@
 <tr><td>GTX 980 Ti</td><td>269</td><td>-</td><td>336</td><td>-</td><td>80.1</td><td>-</td>
 </table>
 
+A more complete set of results (including the Bandwidth for each of the 4 kernels) can be found in `results/opencl-results.csv`
+
 ^ Calculated as 87.5% of ECC off
