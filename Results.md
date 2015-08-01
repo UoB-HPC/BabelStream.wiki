@@ -2,8 +2,9 @@
 <tr><th rowspan="2">Vendor</th><th rowspan="2">Device</th><th colspan="2">Result</th><th colspan="2">Theoretical Peak</th><th colspan="2">% Peak</th></tr>
 <tr><th>ECC off</th><th>ECC on</th><th>ECC off</th><th>ECC on^</th><th>ECC off</th><th>ECC on</th></tr>
 
-<tr><td rowspan="1">AMD</td>
+<tr><td rowspan="2">AMD</td>
 <td>FirePro S9150</td><td>273</td><td></td><td>320</td><td>280</td><td>85.3</td><td></td></tr>
+<tr><td>FirePro S10000</td><td>206</td><td></td><td>240 (x2)</td><td></td><td>85.8</td><td></td></tr>
 
 <tr><td rowspan="7">NVIDIA</td>
 <td>K20c</td><td>174</td><td>152</td><td>208</td><td>182</td><td>83.7</td><td>83.5</td></tr>
