@@ -4,7 +4,7 @@
 
 <tr><td rowspan="6">AMD</td>
 <td>FirePro S9150</td><td>273</td><td></td><td>320</td><td>280</td><td>85.3</td><td></td></tr>
-<tr><td>FirePro S10000</td><td>206</td><td></td><td>240 (x2)</td><td></td><td>85.8</td><td></td></tr>
+<tr><td>FirePro S10000</td><td>206</td><td></td><td>240 (x2)</td><td>210 (x2)</td><td>85.8</td><td></td></tr>
 <tr><td>Radeon R9 295X2</td><td>273</td><td>-</td><td>320 (x2)</td><td>-</td><td>85.3</td><td>-</td></tr>
 <tr><td>Radeon R9 290X</td><td>216</td><td>-</td><td>320</td><td>-</td><td>67.5</td><td>-</td></tr>
 <tr><td>Radeon 7970</td><td>219</td><td>-</td><td>264</td><td>-</td><td>83.0</td><td>-</td></tr>
