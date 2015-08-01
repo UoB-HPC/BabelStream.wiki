@@ -5,11 +5,14 @@
 <tr><td rowspan="1">AMD</td>
 <td>FirePro S9150</td><td>273</td><td></td><td>320</td><td>280</td><td>85.3</td><td></td></tr>
 
-<tr><td rowspan="3">NVIDIA</td>
+<tr><td rowspan="7">NVIDIA</td>
 <td>K20c</td><td>174</td><td>152</td><td>208</td><td>182</td><td>83.7</td><td>83.5</td></tr>
 <tr><td>K40c</td><td>221</td><td>192</td><td>288</td><td>252</td><td>76.7</td><td>76.2</td></tr>
 <tr><td>K80</td><td>205</td><td>182</td><td>480 (240 x 2)</td><td>420 (210 x 2)</td><td>85.4</td><td>86.7</td></tr>
-
+<tr><td>GTX 580</td><td>176</td><td>-</td><td>192.384</td><td>-</td><td>91.5</td><td>-</td>
+<tr><td>GTX 780 Ti</td><td>282</td><td>-</td><td>336.5</td><td>-</td><td>83.8</td><td>-</td>
+<tr><td>GTX 980</td><td>172</td><td>-</td><td>224</td><td>-</td><td>76.8</td><td>-</td>
+<tr><td>GTX 980 Ti</td><td>269</td><td>-</td><td>336</td><td>-</td><td>80.1</td><td>-</td>
 </table>
 
 ^ Calculated as 87.5% of ECC off
