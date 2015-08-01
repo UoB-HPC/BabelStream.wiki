@@ -1,7 +1,7 @@
 Welcome to the GPU-STREAM wiki!
 
 # Building
-Just run `make`. This will build the OpenCL version, and if you have CUDA installed also the CUDA version.
+Just run `make`. This will build the OpenCL version, and if you have CUDA (>= v6.5) installed also the CUDA version.
 
 You can change the default C++ compiler used by building as `make CXX=c++`
 
