@@ -2,9 +2,10 @@
 <tr><th rowspan="2">Vendor</th><th rowspan="2">Device</th><th colspan="2">Result</th><th colspan="2">Theoretical Peak</th><th colspan="2">% Peak</th></tr>
 <tr><th>ECC off</th><th>ECC on</th><th>ECC off</th><th>ECC on^</th><th>ECC off</th><th>ECC on</th></tr>
 
-<tr><td rowspan="5">AMD</td>
+<tr><td rowspan="6">AMD</td>
 <td>FirePro S9150</td><td>273</td><td></td><td>320</td><td>280</td><td>85.3</td><td></td></tr>
 <tr><td>FirePro S10000</td><td>206</td><td></td><td>240 (x2)</td><td>210 (x2)</td><td>85.8</td><td></td></tr>
+<tr><td>Radeon R9 290X</td><td>273</td><td>-</td><td>320</td><td>-</td><td>85.3</td><td>-</td></tr>
 <tr><td>Radeon R9 295X2</td><td>273</td><td>-</td><td>320 (x2)</td><td>-</td><td>85.3</td><td>-</td></tr>
 <tr><td>Radeon 7970</td><td>219</td><td>-</td><td>264</td><td>-</td><td>83.0</td><td>-</td></tr>
 <tr><td>A10 7850K Radeon R7 (APU)</td><td>17</td><td>-</td><td>34.1</td><td>-</td><td>50.0</td><td>-</td></tr>
