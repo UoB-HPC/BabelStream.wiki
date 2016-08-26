@@ -8,9 +8,7 @@ You can also view the [Poster and Extended Abstract](http://sc15.supercomputing.
 > Deakin T, McIntosh-Smith S. GPU-STREAM: Benchmarking the achievable memory bandwidth of Graphics Processing Units. 2015. Poster session presented at IEEE/ACM SuperComputing, Austin, United States.
 
 # Building
-Just run `make`. This will build the OpenCL version, and if you have CUDA (>= v6.5) installed also the CUDA version.
-
-You can change the default C++ compiler used by building as `make CXX=c++`
+See the README.
 
 # Running
 To see the available options when running the benchmark, execute `./gpu-stream-ocl --help`
